@@ -1,0 +1,101 @@
+
+
+body {
+    font-family: Arial, sans-serif;
+    /* حق خطوط الصفحه */
+    background-color: #ffeef2; 
+    margin: 0;
+    padding: 0;
+  }
+  
+
+  h1 {
+    text-align: center;
+      font-size: 2.5em;
+       color: #333;
+       position: relative;
+
+
+  }
+  h1::before, h1::after { 
+    content: "\2764"; /* رمز القلب */
+     color: #f6a5b4;
+      font-size: 1.2em;
+       margin: 0 8px;
+     }
+  
+  h2 {
+    font-size: 24px;
+    margin-left: 60px;
+    color: #222;
+    margin-top: 40px;
+  
+
+  }
+  .video{
+    display: block;
+    /* يجعل الفيديو عنصر كتلي */
+    margin: 30px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  }
+  .products-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  
+  .card {
+    background-color: #fff;
+    width: 230px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.3s ease;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+  }
+  
+ 
+  .card img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    margin-bottom: 10px;
+  }
+  
+  .card h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+    color: #222;
+  }
+  
+  .card p {
+    font-size: 15px;
+    color: #888;
+    margin-bottom: 10px;
+  }
+
+  .add-btn {
+    background-color: #f28ca6; /* وردي ناعم */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .add-btn:hover {
+    background-color: #d96e89;
+  }
+
+  

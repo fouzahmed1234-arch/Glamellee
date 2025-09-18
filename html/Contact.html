@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/bootstrap.css">
+    <link rel="stylesheet" href="../css/css/all.min.css">
+    <link rel="stylesheet" href="../css/styleContact.css">
+    <title>CONTACT</title>
+</head>
+<body>
+   
+
+    <section class="container">
+        <h1 class="text-center my-4"> Contact Us</h1>
+    <div class="row justify-content-center">
+        <div class="col-md-5 bg-white rounded">
+            <p><i class="fas fa-phone"></i>773-235-321</p>
+            <p><i class="fas fa-envelope"></i>Glamelle12@gmile.com</p>
+            <p><i class="fas fa-map-marker-alt"></i>sana'a</p>
+            <img src="../images/contact.jpg"   alt="contact"
+            class="img-fluid mt-3 ">
+        </div>
+        <div class="col-md-5 bg-white rounded p-4 shadow">
+            <from action="#">
+                <div class="mb-3">
+                    <label for="Name"  class="form-label">Name</label>
+                    <input type="text" class="form-control" id="name" required>
+                </div>
+                <div class="mb-3">
+                    <label for="Email"  class="form-label">Email</label>
+                    <input type="email" id="Email" class="form-control"  required>
+                </div>
+                <div class="mb-3">
+                    <label for="message"  class="form-label">Message</label>
+                   <input type="text" class="form-control" id="message"   required></input>
+                </div>
+                <button id="sendbtn" type="button" class="btn btn-pink w-100">Send</button>
+                <div id="notify" style="display:none;" class="alert alert-success mt-3 text-center"></div>
+                                
+
+            </from>
+
+        </div>
+    </div>
+    </section>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script src="../js/contant.js"></script>
+
+</body>
+</html>

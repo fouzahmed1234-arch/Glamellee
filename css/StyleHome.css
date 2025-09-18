@@ -1,0 +1,150 @@
+body{
+    background-color: #fceafc;
+    
+
+}
+
+header{
+    background-color:#fce6eb;
+    padding: 2rem 2rem;
+    border-bottom: 2px solid #e7aab5 ;
+}
+.top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.left  h1{
+    color: #E79CA9;
+    font-size: 3rem;
+    text-shadow: 2px 2px 5px #f4d7de ;
+    margin: 0;
+
+}
+
+
+.left p{
+    color: #777777;
+    font-size: 1.2rem;
+    margin: 5px 0 20 px;
+
+}
+.right img{
+    width: 8rem;
+    height: auto;
+}
+header nav ul{
+    display: flex;
+    list-style: none;
+    padding: 0;
+    gap: 1.5rem;
+    justify-content: center;
+    margin-top: 1.5rem;
+}
+header nav a{
+    color: #333333;
+    font-size: 1.2rem;
+    text-decoration: none;
+    padding: 0.3rem 0.5rem;
+    transition: color 0.3s ease;
+}
+header nav a:hover{
+    color: #D982A8;
+}
+.slider{
+    position: relative;
+    width: 100%;
+    height: 400px;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+.slide{
+position: absolute;
+width: 100%;
+height: 100%;
+opacity: 0;
+transition: opacity 0.5 ease-in-out;
+object-fit: contain;
+
+
+}
+.slide.active {
+
+    opacity: 1;
+    z-index: 1;
+
+}
+table{
+    display: flex;/* يخي العنصر مرن*/
+    justify-content: center;
+    margin-top: 1rem;/*يعمل فاصل بين السلايدر*/
+    width: 100%;
+    
+}
+td{
+    width: 25%;/*كل خلية تاخذ25*/
+    padding: 10px;/* يخلي فاصل لكل محتوى*/
+    text-align: center;
+    vertical-align: top;/*يخلي المحتوى في اعلى الخليه عموديا*/
+}
+
+.table h2{
+    color: #333333;
+    text-align: center;
+    vertical-align: middle;/*النص تتوسط عموديا داخل الخلية*/
+    margin:1.2rem 0 0.2rem;
+
+}
+.table img{
+    width: 100%;
+    max-width: 150px;
+    height: auto;;
+    border-radius: 10px;/*يخلي الزاويا مستديرة شويه*/
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+}
+.table2{
+    display: flex;/* يخي العنصر مرن*/
+    flex-direction: column;/*علشان العناصر تكون تحت بعض*/
+    align-items: center;/*هذا يخلي كل شي باوسط*/
+    /*يعمل فاصل بين السلايدر*/
+    width: 100%;
+}
+.table2 td{
+    width: 25%;/*كل خلية تاخذ25*/
+    padding: 5px;/* يخلي فاصل لكل محتوى*/
+    text-align: center;
+    vertical-align: top;
+}
+.h22{
+    width: 100%;
+    color: #333333;
+    text-align: center;
+    vertical-align: middle;/*النص تتوسط عموديا داخل الخلية*/
+    margin:1.2rem 0 0.2rem;
+}
+.table2 img{
+    width: 100%;
+    max-width: 150px;
+    height: auto;;
+    border-radius: 10px;/*يخلي الزاويا مستديرة شويه*/
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+}
+.add-btn{
+    background-color: #e4b8c4;
+    color: #fff;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 1.5rem;/* يجعل الزر دائري الحواف*/
+    font-size:0.9rem;
+    cursor: pointer;/*يغير شكل الموشر الى يد*/
+    transition: background-color 0.3s;
+    transform: 0.3s ease-in-out;
+} 
+.add-btn:hover{
+    background-color: #d48aa2; /* لون اغمق عندالمرور*/
+    transform: scale(1.05);/*تاثير تكبير بسيط*/
+}

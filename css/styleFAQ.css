@@ -1,0 +1,58 @@
+body{
+background-color:#fff0f5 ;
+font-family: 'Segoe UI', sans-serif;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+margin: 0;
+}
+.faq-container{
+    background-color: white;
+    padding: 30px 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0,0,0.1);
+    width: 100%;
+    max-width: 600px;
+}
+.faq-container h1{
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #333;
+}
+.faq-item{
+    margin-bottom: 15px;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #eee;
+}
+
+.question{
+    width: 100%;
+    padding: 15px 20px;
+    text-align: left;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #fefefe;
+    border: none;
+    cursor: pointer;
+   outline: none;
+   /* يبعد ااطار الازرق عند النقر او التركيز */
+   transition:background-color 0.3;
+
+
+}
+.question:hover{
+    background-color: #ffe4ec;
+}
+.answer{
+padding: 15px 20px;
+background-color: #fff9fc;
+display: none;
+font-size: 15px;
+color: #555;
+
+
+
+}

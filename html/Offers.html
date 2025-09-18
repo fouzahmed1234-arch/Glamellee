@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offers</title>
+    <link rel="stylesheet" href="../css/bootstrap.css">
+    <link rel="stylesheet" href="../css/styleOffers.css">
+</head>
+<body>
+    <header>
+    <h1>Glamelle Special Offers</h1>
+    <p>Enjoy exvlusive discounts no makeup and skincare product</p>
+</header>
+<section>
+    <h2 >Makeup Deals</h2>
+    <div class="cardo">
+        <div class="card">
+         <a href="login.html">  <img src="../images/Offers/3.jpg"></a> 
+         <h3>3CE Velvet Lip<br> Tint Set</h3>
+         <p><del>50 USD</del> 35 USD</p>
+         <a href="login.html" ><button  class="add-btn">Shop Now  </button></a> 
+        </div>
+
+            <div class="card">
+             <a href="login.html">  <img src="../images/Offers/4.jpg"></a> 
+             <h3>Fancy Glitter<br> Perfume Bottles</h3>
+             <p><del>30 USD</del> 20 USD</p>
+
+             <a href="login.html" ><button  class="add-btn">Shop Now </button></a> 
+        
+            </div>
+   
+
+                <div class="card">
+                 <a href="login.html">  <img src="../images/Offers/6.jpg"></a> 
+                 <h3>PAGEVINE Lipstick -<br> Golden Edition</h3>
+                 <p><del>32 USD</del>  22 USD</p>
+                 <a href="login.html" ><button  class="add-btn">Shop Now  </button></a>  
+                 
+       
+                </div>
+     </div>
+    <h2 >skincare Offers</h2>
+    
+         <div class="cardo">
+            <div class="card">
+             <a href="login.html">  <img src="../images/Offers/1.jpg"></a> 
+             <h3>Innisfree Jeju Cherry <br>Blossom Set (Skin +<br> Lotion + Creams)</h3>
+             <p><del>80 USD</del> 55 USD</p>
+             <a href="login.html" ><button  class="add-btn">Shop Now  </button></a> 
+             <button class="  add-btn openOfferModalBtn"  >Offer details</button>        
+        
+            </div>
+                <div class="card">
+                 <a href="login.html">  <img src="../images/Offers/2.jpg"></a> 
+                 <h3>Sunday Rain<br> Body Scrub - Rose</h3>
+                 <p><del>25 USD</del> 18 USD</p>
+                 <a href="login.html" ><button  class="add-btn">shop Now  </button></a> 
+                 <button class=" add-btn openOfferModalBtn" >Offer details</button>        
+        
+                </div>               
+
+
+                    <div class="card">
+                     <a href="login.html">  <img src="../images/Offers/5.jpg"></a> 
+                     <h3>Sweet Lips - <br>Strawberry Lip Scrub</h3>
+                     <p><del> 15 USD</del> 10 USD</p>
+                     <a href="login.html" ><button  class="add-btn">Shop Now </button></a>   
+                     <button class="  add-btn openOfferModalBtn"  >Offer details</button>        
+      
+                    </div>
+         </div>
+   <!-- Modal -->
+<div class="modal fade" id="offerModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Offer details</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="إغلاق"></button>
+        </div>
+        <div class="modal-body" id="offerModalContent">
+          <!-- هنا بنحمل المحتوى بـ Ajax -->
+        </div>
+      </div>
+    </div>
+  </div>  
+</section>
+<script src="../js/jquery-3.6.0.min.js"></script>
+<script src="../js/bootstrap.js"></script>
+<script src="../js/offers.js"></script>
+</body>
+</html>
